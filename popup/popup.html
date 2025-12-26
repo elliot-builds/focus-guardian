@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Guardian</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🚫 Focus Guardian</h1>
+    </header>
+
+    <!-- Blocked Sites Section -->
+    <section class="blocked-sites">
+      <h2>Blocked Sites</h2>
+      <div class="add-site">
+        <input type="text" id="siteInput" placeholder="example.com" />
+        <button id="addBtn">Add</button>
+      </div>
+      <div id="sitesList" class="sites-list"></div>
+      <div id="emptyState" class="empty-state">
+        No sites blocked yet. Add a site above to get started.
+      </div>
+    </section>
+
+    <!-- Timer Section -->
+    <section class="timer-section">
+      <h2>Temporary Unblock</h2>
+      <div id="timerInactive" class="timer-controls">
+        <div class="quick-actions">
+          <button class="timer-btn" data-duration="15">15 min</button>
+          <button class="timer-btn" data-duration="30">30 min</button>
+          <button class="timer-btn" data-duration="60">1 hour</button>
+        </div>
+        <div class="custom-timer">
+          <input type="number" id="customDuration" placeholder="Custom minutes" min="1" max="1440" />
+          <button id="customTimerBtn">Start</button>
+        </div>
+      </div>
+      <div id="timerActive" class="timer-active" style="display: none;">
+        <p class="timer-status">All sites unblocked</p>
+        <p class="timer-countdown" id="countdown"></p>
+        <button id="endTimerBtn" class="end-timer">End Timer</button>
+      </div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

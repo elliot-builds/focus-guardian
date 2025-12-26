@@ -1,0 +1,20 @@
+{
+  "name": "focus-guardian",
+  "version": "1.0.0",
+  "description": "Focus Guardian - Block distracting websites and temporarily unblock them with a timer",
+  "scripts": {
+    "dev": "echo 'Load the extension in Chrome at chrome://extensions with Developer mode enabled'",
+    "lint": "echo 'Add ESLint configuration if needed'",
+    "test": "echo 'Add testing framework if needed'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "browser-extension",
+    "manifest-v3",
+    "website-blocker",
+    "productivity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}
